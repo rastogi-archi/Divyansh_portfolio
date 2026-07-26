@@ -3,10 +3,10 @@
 @theme {
   --font-serif: "Playfair Display", serif;
   --font-sans: "Inter", sans-serif;
-  
-  --color-primary: #2C365A;
-  --color-background: #EEE8DF;
-  --color-secondary: #C4BCB0;
+
+  --color-primary: #052659;
+  --color-background: #ffffff;
+  --color-secondary: #052659;
 }
 
 html {
@@ -15,12 +15,20 @@ html {
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
   background-color: var(--color-background);
   color: var(--color-primary);
   font-family: var(--font-sans);
 }
 
-h1, h2, h3, h4, h5, h6, .font-serif {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-serif {
   font-family: var(--font-serif);
 }
 
@@ -32,9 +40,22 @@ h1, h2, h3, h4, h5, h6, .font-serif {
   background-color: var(--color-primary);
 }
 
-/* Custom background pattern for Hero section */
+.border-primary {
+  border-color: var(--color-primary);
+}
+
+/* Custom grid pattern for the Hero section */
 .bg-grid-pattern {
   background-size: 40px 40px;
-  background-image: linear-gradient(to right, rgba(44, 54, 90, 0.05) 1px, transparent 1px),
-                    linear-gradient(to bottom, rgba(44, 54, 90, 0.05) 1px, transparent 1px);
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(5, 38, 89, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(5, 38, 89, 0.05) 1px,
+      transparent 1px
+    );
 }

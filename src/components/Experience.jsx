@@ -1,7 +1,16 @@
-import { CircleDot, Sparkles, Camera } from 'lucide-react';
+import { Sparkles, Camera } from "lucide-react";
 
 export default function Experience() {
   const experiences = [
+    {
+      date: "JUL 2026 – PRESENT",
+      role: "Graphic Designer & Video Editor Intern",
+      company: "Brick Brown",
+      points: [
+        "Designing graphics and visual assets for social media, marketing and brand campaigns.",
+        "Editing short-form videos and promotional content while maintaining brand consistency."
+      ]
+    },
     {
       date: "NOV 2025 – APR 2026",
       role: "UI/UX Designer Intern",
@@ -12,9 +21,18 @@ export default function Experience() {
       ]
     },
     {
-      date: "OCT '25 – MAR '26",
+      date: "SEP 2025 – NOV 2025",
+      role: "Designer",
+      company: "Screw Bazaar",
+      points: [
+        "Designed the complete website experience, from layout and user flows to final interface design.",
+        "Created reusable UI elements and visual components to maintain consistency across the website."
+      ]
+    },
+    {
+      date: "OCT 2025 – MAR 2026",
       role: "Freelance Video Editor",
-      company: "Remote - 5+ Clients",
+      company: "Remote · 5+ Clients",
       points: [
         "Delivered reels, promos and ad creatives for Instagram, YouTube and brand campaigns.",
         "Shipped on tight deadlines with consistent visual coherence and narrative clarity."
@@ -37,40 +55,71 @@ export default function Experience() {
   ];
 
   return (
-    <section id="experience" className="max-w-7xl mx-auto px-6 pt-24 w-full">
+    <section
+      id="experience"
+      className="max-w-7xl mx-auto px-6 pt-24 w-full bg-white"
+    >
       <div className="mb-12">
-        <p className="text-xs font-semibold tracking-widest text-primary/60 uppercase mb-2">EXPLORE MY</p>
-        <h2 className="text-5xl font-serif text-primary">Experience</h2>
+        <p className="text-xs font-semibold tracking-widest text-[#052659]/60 uppercase mb-2">
+          EXPLORE MY
+        </p>
+
+        <h2 className="text-5xl font-serif text-[#052659]">
+          Experience
+        </h2>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">
-        {experiences.map((exp, index) => {
+        {experiences.map((exp) => {
           const Icon = exp.icon;
+
           return (
-            <div key={index} className="bg-[#EEE8DF] rounded-[2rem] p-8 md:p-10 border border-[#C4BCB0] flex flex-col">
-              <div className="flex items-center gap-2 text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
+            <div
+              key={`${exp.company}-${exp.role}`}
+              className="bg-white rounded-[2rem] p-8 md:p-10 border border-[#052659]/20 shadow-sm flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+            >
+              <div className="flex items-center gap-2 text-[#052659] text-sm font-semibold tracking-wider mb-4 uppercase">
                 {Icon && (
-                  <Icon size={14} className="text-[#C4BCB0]" />
+                  <Icon
+                    size={14}
+                    className="text-[#052659]/40"
+                  />
                 )}
+
                 <span>{exp.date}</span>
               </div>
-              
-              <h3 className="text-3xl font-serif font-bold mb-2 text-primary">{exp.role}</h3>
-              <p className="text-primary font-semibold mb-8">{exp.company}</p>
-              
+
+              <h3 className="text-3xl font-serif font-bold mb-2 text-[#052659]">
+                {exp.role}
+              </h3>
+
+              <p className="text-[#052659]/80 font-semibold mb-8">
+                {exp.company}
+              </p>
+
               {exp.points && (
-                <ul className="space-y-4 text-primary/80 mt-auto">
-                  {exp.points.map((point, i) => (
-                    <li key={i} className="flex gap-3">
-                      <span className="text-[#C4BCB0] mt-1.5 flex-shrink-0">•</span>
-                      <span className="leading-relaxed">{point}</span>
+                <ul className="space-y-4 text-[#052659]/75 mt-auto">
+                  {exp.points.map((point, pointIndex) => (
+                    <li
+                      key={pointIndex}
+                      className="flex gap-3"
+                    >
+                      <span className="text-[#052659]/40 mt-1.5 flex-shrink-0">
+                        •
+                      </span>
+
+                      <span className="leading-relaxed">
+                        {point}
+                      </span>
                     </li>
                   ))}
                 </ul>
               )}
-              
+
               {exp.subtitle && (
-                <p className="text-primary/80 mt-auto italic text-sm font-bold">{exp.subtitle}</p>
+                <p className="text-[#052659]/70 mt-auto italic text-sm font-bold">
+                  {exp.subtitle}
+                </p>
               )}
             </div>
           );
