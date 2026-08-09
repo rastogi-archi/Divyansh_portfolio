@@ -3,6 +3,7 @@ import imgMedlife from "../assets/med.png";
 import imgPayment from "../assets/payment.png";
 import imgGreenPista from "../assets/Home.png";
 import imgFreelance from "../assets/freelance.jpg";
+import imgGraphic from "../assets//A1_4_5.png";
 
 export default function Projects() {
   const projects = [
@@ -45,7 +46,17 @@ export default function Projects() {
       image: imgFreelance,
       buttonText: "Google Drive",
       link: "https://drive.google.com/drive/folders/1X--rfSN43BnQzi6UeK3PpBfZPW7M_nfT?usp=drive_link"
-    }
+    },
+    {
+      id: "05",
+      title: "Graphic Designs",
+      category: "DESIGN · GRAPHIC",
+      description:
+        "A collection of creative graphic designs focused on modern visuals, engaging compositions, and impactful brand communication.",
+      image: imgGraphic,
+      buttonText: "View Project",
+      link: "https://drive.google.com/drive/folders/19rxeokTIUhJD-BLiLIo744UGlFazGwYm?usp=sharing"
+    },
   ];
 
   return (
