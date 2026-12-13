@@ -51,7 +51,9 @@ export default function Hero() {
             </a>
 
             <a
-              href="https://drive.google.com/uc?export=download&id=15IgPSbLRwsp1MK1orpt1QO0HP-5kf5FJ"
+              href="https://drive.google.com/file/d/1_P4LZfUtuQ45vXbcHGZdJJvwq6yjC1sL/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-[#052659]/25 text-[#052659] font-medium hover:bg-[#052659] hover:text-white transition-colors duration-300 whitespace-nowrap text-center"
             >
               <Download size={18} />

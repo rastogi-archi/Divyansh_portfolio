@@ -44,14 +44,7 @@ export default function About() {
 
       <div className="max-w-3xl">
         <p className="text-xl md:text-2xl text-[#052659]/80 leading-relaxed">
-          I&apos;m a UI/UX designer and video editor creating clean,
-          intuitive digital interfaces and visually engaging video content.
-          Skilled in{" "}
-          <span className="font-semibold text-[#052659]">
-            Figma, Framer, Spline, CapCut
-          </span>{" "}
-          and Premiere Pro, I focus on clarity, smooth user flow and
-          storytelling that matches brand goals and lifts engagement.
+          I’m a creative designer working across Graphic Design, UI/UX, and Video Editing. I blend visual aesthetics with functional thinking to create impactful brand visuals, seamless digital experiences, and engaging content. My approach is rooted in creativity, attention to detail, and a passion for turning ideas into meaningful design.
         </p>
       </div>
     </section>

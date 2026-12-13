@@ -3,7 +3,25 @@ import { Sparkles, Camera } from "lucide-react";
 export default function Experience() {
   const experiences = [
     {
-      date: "JUL 2026 – PRESENT",
+      date: "AUG 2026 – PRESENT",
+      role: "Graphic and Motion Design Executive",
+      company: "Fin Maverick",
+      points: [
+        "Designed impactful graphics, web layouts, social media creatives, and promotional assets aligned with brand identity and visual consistency.",
+        "Created engaging motion graphics, animated reels, and video content using creative storytelling, transitions, and visual effects."
+      ]
+    },
+    {
+      date: "AUG 2026 – PRESENT",
+      role: "Freelance Graphic Designer",
+      company: "Kuberns, Four Atoms, Qosha, Selective Skin",
+      points: [
+        "Worked with multiple brands as a freelance Graphic Designer, creating website visuals, social media creatives, and promotional designs.",
+        "Designed engaging Product Detail Pages (PDPs) and brand assets, ensuring visual consistency and alignment with brand identity."
+      ]
+    },
+    {
+      date: "JUN 2026 – AUG 2026",
       role: "Graphic Designer & Video Editor Intern",
       company: "Brick Brown",
       points: [

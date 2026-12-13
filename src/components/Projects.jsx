@@ -1,9 +1,11 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Clapperboard, Palette } from "lucide-react";
 import imgMedlife from "../assets/med.png";
 import imgPayment from "../assets/payment.png";
 import imgGreenPista from "../assets/Home.png";
 import imgFreelance from "../assets/freelance.jpg";
-import imgGraphic from "../assets//A1_4_5.png";
+import imgGraphic from "../assets/A1_4_5.png";
+import imgMotion from "../assets//Motion Graphic Designs on Mountain Road.png";
+import imgFreelanceGraphic from "../assets/Graphic Designs in a Dreamy Grid Sky.png";
 
 export default function Projects() {
   const projects = [
@@ -57,6 +59,26 @@ export default function Projects() {
       buttonText: "View Project",
       link: "https://drive.google.com/drive/folders/19rxeokTIUhJD-BLiLIo744UGlFazGwYm?usp=sharing"
     },
+    {
+      id: "06",
+      title: "Motion Graphics",
+      category: "DESIGN · MOTION",
+      description:
+        "A collection of motion graphics and animated visuals focused on dynamic storytelling, smooth transitions, engaging movement, and impactful visual communication.",
+      image: imgMotion,
+      buttonText: "View Project",
+      link: "https://drive.google.com/drive/folders/1uA2ScAxYO4VDt4dosyzKH4E_JZjymyHT?usp=sharing"
+    },
+    {
+      id: "07",
+      title: "Freelance Graphic Designs",
+      category: "DESIGN · FREELANCE",
+      description:
+        "A collection of freelance graphic design projects focused on creative visuals, brand identity, engaging compositions, and impactful digital communication.",
+      image: imgFreelanceGraphic,
+      buttonText: "View Project",
+      link: "https://drive.google.com/drive/folders/10SGFqi8WK9J9e9xn7Z-8FgphhPye2SYW?usp=sharing"
+    },
   ];
 
   return (
@@ -78,15 +100,21 @@ export default function Projects() {
         {projects.map((project) => (
           <article
             key={project.id}
-            className="group relative rounded-[2.5rem] overflow-hidden bg-white border border-[#052659]/20 flex flex-col h-[550px] md:h-[650px] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+            className="group relative rounded-[2.5rem] overflow-hidden bg-white border border-[#052659]/20 flex flex-col min-h-[550px] md:min-h-[650px] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
             {/* Image Section */}
-            <div className="w-full h-[48%] overflow-hidden relative bg-white">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-              />
+            <div className="w-full h-64 md:h-72 shrink-0 overflow-hidden relative bg-white">
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                />
+              ) : (
+                <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-[#052659] to-[#527ca9] text-white">
+                  <project.icon size={72} strokeWidth={1.25} aria-hidden="true" />
+                </div>
+              )}
 
               <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-white to-transparent z-10" />
 
